@@ -1,9 +1,9 @@
 * [[v 0.02.05 | Changelog#cooking-with-tfc-v00205]]
 
 ## Terrafirmacraft, Forge and Minecraft Version Support
-* Terrafirmacraft
-* Forge
-* Minecraft 1.7.10 is supported
+* Terrafirmacraft 0.79.29
+* Forge 10.13.4.1558-1.7.10
+* Minecraft 1.7.10
 
 ## Cooking with TFC v0.02.05
 **New Features**
