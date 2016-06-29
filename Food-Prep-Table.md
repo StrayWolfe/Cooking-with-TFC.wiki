@@ -1,6 +1,6 @@
 ![Tables](http://i.imgur.com/jvbPoKS.jpg)
 
-* [[Use & Interface | Food-Prep-Table#use-&-interface]]
+* [[Use & Interface | Food-Prep-Table#use--interface]]
 * [[Crafting Recipe | Food-Prep-Table#crafting-recipe]]
 * [[Sandwiches | Food-Prep-Table#sandwiches]]
 * [[Salads | Food-Prep-Table#salads]]
