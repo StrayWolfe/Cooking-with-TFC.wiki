@@ -1,11 +1,11 @@
 ![Tables](http://i.imgur.com/jvbPoKS.jpg)
 
-* [[Use & Interface | Food-Prep-Table#Use-&-Interface]]
-* [[Crafting Recipe | Food-Prep-Table#Crafting-Recipe]]
-* [[Sandwiches | Food-Prep-Table#Sandwiches]]
-* [[Salads | Food-Prep-Table#Salads]]
-* [[Salted Meats | Food-Prep-Table#Salted-Meats]]
-* [[Dough | Food-Prep-Table#Dough]]
+* [[Use & Interface | Food-Prep-Table#use-&-interface]]
+* [[Crafting Recipe | Food-Prep-Table#crafting-recipe]]
+* [[Sandwiches | Food-Prep-Table#sandwiches]]
+* [[Salads | Food-Prep-Table#salads]]
+* [[Salted Meats | Food-Prep-Table#salted-meats]]
+* [[Dough | Food-Prep-Table#dough]]
 
 ##Use & Interface
 The Food Prep Table is used to make meals like salads and sandwiches. Simply place the required ingredients and cookware into the ingredient and cookware slots, respectively, then press the "Recipe" button and see all of the recipes you can create. The ingredients and cookware only need to be in a slot in the cooking table and it does not matter which slots you choose; ingredients must be in an ingredient slot and cookware must be in a cookware slot. You can change the meal with the arrows on either side of the recipe slot. Once you pick up the meal from the recipe output slot, it will be crafted and the ingredients will be consumed. The Food Prep Table will attempt to make a recipe as long as the required ingredients are present, so even if you do not have the listed amounts of ingredients you might still be able to craft the recipe. The table will cut the required ingredients, so you will not need to match the weights of the recipes. If you do not have the minimum amount of an ingredient, the output item weight will be less than the listed recipe output weight. The required ingredients for each recipe is provided in NEI and listed below.
