@@ -1,16 +1,16 @@
 ![Tables](http://i.imgur.com/jvbPoKS.jpg)
 
 ***
-This is where you make your meals. Simply place the required ingredients and cookware into the table, press the "Recipe" button and see all of the recipes you can create. You can change the meal with the arrows on either side of the recipe slot. Once you pick up the meal, it will be crafted just like a crafting recipe and the ingredients will be consumed. The required ingredients for each recipe is provided in NEI.
+The Food Prep Table is used to make meals like salads and sandwiches. Simply place the required ingredients and cookware into the ingredient and cookware slots, respectively, then press the "Recipe" button and see all of the recipes you can create. You can change the meal with the arrows on either side of the recipe slot. Once you pick up the meal from the recipe output slot, it will be crafted and the ingredients will be consumed. The required ingredients for each recipe is provided in NEI.
 
 ![Food Prep GUI](http://i.imgur.com/oNtiOZg.png) 
 
-1. Cooking Utensils
-2. Ingredients
+1. Cookware Slots
+2. Ingredient Slots
 3. Previous Recipe Output Button
-4. Recipe Output
+4. Recipe Output Slot
 5. Next Recipe Output Button
-6. Recipe Processing Button
+6. Recipe Button
 
 
 ***
