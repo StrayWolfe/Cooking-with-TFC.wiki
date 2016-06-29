@@ -1,6 +1,6 @@
 **TFC Foods**
 
-All TFC food can be converted to Cooking with TFC Food by dropping the item on the ground and picking it back up.
+All TFC food can be converted to Cooking with TFC Food by dropping the item on the ground and picking it back up. Salads and sandwiches are now made in [Food Prep Tables](https://github.com/JAWolfe04/Cooking-with-TFC/wiki/Food-Prep-Table). The salads and sandwiches have specific predefined recipes rather than dynamic recipes meaning specific ingredients must be used to make either a salad or sandwich. For example, a Rye Roast Beef Sandwich requires rye bread, cooked beef, cabbage, tomato and onion.
 ***
 
 **Meats**
@@ -28,3 +28,9 @@ Animals are now spawned with variable health, based on their size and strength. 
 Grains are now refined by right-clicking the barley, oat, rice, rye or wheat on a hard surface to place it. Next, repeatedly left-click the barley, oat, rice, rye or wheat to separate it into grains and straw. The grain is then processed in the quern to flour. The flour is made into dough in the Food Prep Table with water and a mixing bowl. The following image shows the various levels of grain processing.
 
 ![Grain Refining](http://i.imgur.com/5Dp3a2L.png)
+
+***
+
+**Food Prep Surface**
+
+A knife can no longer be used on a surface to make it a Food Prep Surface. Instead, make a [Food Prep Table](https://github.com/JAWolfe04/Cooking-with-TFC/wiki/Food-Prep-Table) and place it in the world to make salads and sandwiches. Existing Food Surfaces are destroyed when they are accesses, dropping all of their contents onto the ground.
