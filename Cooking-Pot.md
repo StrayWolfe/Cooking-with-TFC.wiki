@@ -1,6 +1,10 @@
 ![Cooking Pot](http://i.imgur.com/xraFWdc.png)
 ***
-The cooking pot is used to cook soups and stews, boil meats or evaporate salt water into salt. It is crafted from clay and fired in a kiln. The cooking pot can be placed on a firepit by shift + right-clicking the pot on the firepit.
+The cooking pot is used to cook soups and stews, boil meats or evaporate salt water into salt. It is crafted from 5 clay with the following recipe and fired in a kiln. The cooking pot can be placed on a firepit by shift + right-clicking the pot on the firepit.
+
+![Cooking Pot Recipe](http://i.imgur.com/KBzh4pM.png)
+
+***
 
 ![Cooking Pot GUI](http://i.imgur.com/bsNLJ9I.png)
 
