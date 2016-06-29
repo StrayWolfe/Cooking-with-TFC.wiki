@@ -3,7 +3,14 @@
 ***
 This is where you make your meals. Simply place the required ingredients and cookware into the table, press the "Recipe" button and see all of the recipes you can create. You can change the meal with the arrows on either side of the recipe slot. Once you pick up the meal, it will be crafted just like a crafting recipe and the ingredients will be consumed. The required ingredients for each recipe is provided in NEI.
 
-![Food Prep GUI](http://i.imgur.com/2iifwS8.jpg) 
+![Food Prep GUI](http://i.imgur.com/oNtiOZg.png) 
+
+1. Cooking Utensils
+2. Ingredients
+3. Previous Recipe Output Button
+4. Recipe Output
+5. Next Recipe Output Button
+6. Recipe Processing Button
 
 
 ***
