@@ -1,9 +1,33 @@
+* [[v 0.0.3.0 | Changelog#cooking-with-tfc-v0030]]
 * [[v 0.02.05 | Changelog#cooking-with-tfc-v00205]]
 
 ## Terrafirmacraft, Forge and Minecraft Version Support
 * Terrafirmacraft 0.79.29
 * Forge 10.13.4.1558-1.7.10
 * Minecraft 1.7.10
+
+## Cooking with TFC v0.0.3.0
+**New Features**
+* Added GUI-less sandwich making with dynamic recipes
+* Added GUI-less salad making with dynamic recipes
+* Added GUI-less meat salting
+* Added GUI-less mixing bowl for dough
+* Added GUI-less cooking pot cooking
+* Added config to toggle diminishing returns
+* Added config to diable TFC food conversion on pickup
+* Added API
+
+**Tweaks**
+* Removed all GUIs
+* Changed prep table behavior to facilitate GUI-less cooking
+* Rewrote code layout and mod versioning to follow standard conventions
+
+**Bug Fixes**
+* Fixed TFC food disappearing when picked up
+* Fixed pheasants turning into chickens
+
+**Compatibility**
+* Added Terramisc compatibility
 
 ## Cooking with TFC v0.02.05
 **New Features**
@@ -17,7 +41,6 @@
 * Added Vegetable soup, Tomato soup, Chicken soup, Beef stew, Venison stew and Fish chowder
 * Added changelog
 * Added config for hiding TFC Foods from the creative menu and NEI, hidden by default
-
 
 **Tweaks**
 * Meats are now cooked like breads
