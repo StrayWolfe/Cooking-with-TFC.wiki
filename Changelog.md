@@ -1,4 +1,5 @@
-* [[v 0.0.4.0 | Changelog#cooking-with-tfc-v0030]]
+* [[v 0.0.4.1 | Changelog#cooking-with-tfc-v0041]]
+* [[v 0.0.4.0 | Changelog#cooking-with-tfc-v0040]]
 * [[v 0.0.3.0 | Changelog#cooking-with-tfc-v0030]]
 * [[v 0.02.05 | Changelog#cooking-with-tfc-v00205]]
 
@@ -6,6 +7,10 @@
 * Terrafirmacraft 0.79.29
 * Forge 10.13.4.1558-1.7.10
 * Minecraft 1.7.10
+
+## Cooking with TFC v0.0.4.1
+**Bug Fixes**
+* Fixed clients being kicked from server while eating
 
 ## Cooking with TFC v0.0.4.0
 **New Feature**
