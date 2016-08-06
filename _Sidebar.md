@@ -1,5 +1,5 @@
 ## Table Of Contents
-* [[ Home | Home]]
+* [[ Home | Cooking with TFC]]
 * [[TFC Changes | TFC Changes]]
 * [[Food Prep Table | Food Prep Table]]
 * [[Cooking Pot | Cooking Pot]]
