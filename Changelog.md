@@ -3,8 +3,8 @@
 * [[v 0.0.3.0 | Changelog#cooking-with-tfc-v0030]]
 * [[v 0.02.05 | Changelog#cooking-with-tfc-v00205]]
 
-## Terrafirmacraft, Forge and Minecraft Version Sup4ort
-* Terrafirmacraft 0.79.29
+## Terrafirmacraft, Forge and Minecraft Version Support
+* Terrafirmacraft 0.79.29.922
 * Forge 10.13.4.1558-1.7.10
 * Minecraft 1.7.10
 
