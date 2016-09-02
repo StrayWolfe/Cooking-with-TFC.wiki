@@ -13,6 +13,13 @@ Raw meats boiled in fresh water in a cooking pot can become boiled meats. Salted
 Rock salt now produces 8 oz. of rock salt from being crushed in a quern. A bucket of salt water can be boiled off for 2 hours in a cooking pot giving 2 oz. of sea salt.
 ***
 
+**Grains**
+
+Grains are now refined by right-clicking the whole grain on a hard surface to place it. Next, repeatedly left-click the grain to separate it into refined grain and straw. The refined grain is then processed in the quern to flour. The flour is made into dough in a [Mixing Bowl](https://github.com/StrayWolfe/Cooking-with-TFC/wiki/Mixing-Bowl) with water. The following image shows the various levels of grain processing.
+
+![Grain Refining](http://i.imgur.com/5Dp3a2L.png)
+***
+
 **Food Prep Surface**
 
 A knife can no longer be used on a surface to make it a Food Prep Surface. Instead, make a [Food Prep Table](https://github.com/StrayWolfe/Cooking-with-TFC/wiki/Food-Prep-Table) and place it in the world to make salads and sandwiches. Existing Food Surfaces are destroyed when they are accesses, dropping all of their contents onto the ground.
