@@ -1,10 +1,11 @@
-![Cooking Pot](http://i.imgur.com/JWA6660.png)
 * [[Usage| Cooking-Pot#usage]]
 * [[Crafting Recipe | Cooking-Pot#crafting-recipe]]
 * [[Soups | Cooking-Pot#soups]]
 * [[Stews | Cooking-Pot#stews]]
 * [[Broth & Boiled Meats | Cooking-Pot#broth--boiled-meats]]
 * [[Sea Salt | Cooking-Pot#sea-salt]]
+
+![Cooking Pot](http://i.imgur.com/JWA6660.png)
 
 ##Usage
 The cooking pot is used to cook soups and stews, boil meats or evaporate salt water into sea salt. The cooking pot is placed on the fire pit by shift + right clicking a fire pit with a cooking pot. The cooking pot can be removed from the fire pit by shift + right clicking the side of an empty pot that is covered with its lid with an empty hand. 
