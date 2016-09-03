@@ -1,3 +1,9 @@
+* [[TFC Foods| TFC-Changes#tfc-foods]]
+* [[Meats| TFC-Changes#meats]]
+* [[Salts| TFC-Changes#salts]]
+* [[Grains| TFC-Changes#grains]]
+* [[Food Prep Surface| TFC-Changes#food-prep-surface]]
+
 **TFC Foods**
 
 Salads and sandwiches are now made on [Food Prep Tables](https://github.com/StrayWolfe/Cooking-with-TFC/wiki/Food-Prep-Table). The salads and sandwiches can be made from any edible food and have dynamic recipes that change based on the contents. For example, a Rye Roast Beef Sandwich is made from rye bread, cooked beef and any other ingredient you would want to add.
