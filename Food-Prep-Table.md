@@ -1,10 +1,10 @@
-![Tables](http://i.imgur.com/jvbPoKS.jpg)
-
 * [[Crafting Recipe | Food-Prep-Table#crafting-recipe]]
 * [[Use | Food-Prep-Table#use]]
 * [[Sandwiches | Food-Prep-Table#sandwiches]]
 * [[Salads | Food-Prep-Table#salads]]
 * [[Salted Meats | Food-Prep-Table#salted-meats]]
+
+![Tables](http://i.imgur.com/jvbPoKS.jpg)
 
 ##Crafting Recipe
 The crafting recipe is shown below. The table produced is based on the type of wood used in crafting. The same wood types must be used in crafting.
