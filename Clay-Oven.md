@@ -6,7 +6,7 @@
 ![Clay Oven](http://i.imgur.com/wpzQtYQ.png)
 
 ##Usage
-The Clay Oven is used to bake food. Once the oven has fully hardened, food can be added to the oven by right-clicking the opening of the oven with the food to be added. A food item can removed from the oven by right-clicking on the item with an empty hand. The oven can be fueled by right-clicking the opening of the oven with any combination of TFC coal, TFC charcoal and any TFC log. The oven can hold up to 4 fuel items. The fuel can be retrieved by shift + right-clicking the opening of the oven with an empty hand. The oven can be ignited by right-clicking the opening of the oven with either flint & steel or a firestarter.
+The Clay Oven is used to bake food. Once the oven has fully hardened, food can be added to the oven by right-clicking the opening of the oven with the food to be added. A food item can removed from the oven by right-clicking on the item with an empty hand. The oven can be fueled by right-clicking the opening of the oven with any combination of TFC coal, TFC charcoal and any TFC log. The oven can hold up to 4 fuel items. The fuel can be retrieved by shift + right-clicking the opening of the oven with an empty hand. The oven can be ignited by right-clicking the opening of the oven with either flint & steel or a firestarter. The Clay Oven has between 400-500 ignitions before the oven cracks and is destroyed dropping its contents.
 
 ##Baked Goods
 Currently the only items that can be baked are the various doughs.
