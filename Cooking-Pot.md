@@ -18,7 +18,7 @@ The cooking pot must reach the appropriate temperature before the recipe will be
 ##Crafting Recipe
 The Cooking Pot is crafted from 5 clay with the following recipe and fired in a kiln.
 
-![Cooking Pot Recipe](http://i.imgur.com/KBzh4pM.png)
+![Cooking Pot Recipe](http://i.imgur.com/f0ZHM6a.png)
 
 ##Soups
 All soups make 4 bowls of soup, simply right-click the top of a pot with a ceramic bowl to retrieve the soup. The following lists the required ingredients and fluid for each recipe.
