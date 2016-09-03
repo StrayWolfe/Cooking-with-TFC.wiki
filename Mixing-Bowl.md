@@ -5,4 +5,4 @@ The mixing bowl is used to make dough from ground flour and fresh water. It can 
 ***
 The mixing bowl is made with 5 clay from the following recipe and is cooked in the pit kiln. 
 
-![Recipe](http://i.imgur.com/2DGH48E.png)
+![Mixing Bowl Recipe](http://i.imgur.com/TwFVCmw.jpg)
