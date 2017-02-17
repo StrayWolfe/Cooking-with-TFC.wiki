@@ -1,3 +1,4 @@
+* [[v 0.0.6.0 | Changelog#cooking-with-tfc-v0060]]
 * [[v 0.0.5.0 | Changelog#cooking-with-tfc-v0050]]
 * [[v 0.0.4.1 | Changelog#cooking-with-tfc-v0041]]
 * [[v 0.0.4.0 | Changelog#cooking-with-tfc-v0040]]
@@ -8,6 +9,20 @@
 * Terrafirmacraft 0.79.29.922
 * Forge 10.13.4.1558-1.7.10
 * Minecraft 1.7.10
+
+## Cooking with TFC v0.0.6.0
+**New Features**
+* Added New Crops: pumpkin, watermelon, mushrooms, celery and lettuce
+* Added ability to store items on top of the prep table
+
+**Tweaks**
+* Pumpkins now drop pumpkin seeds rather than the pumpkin. Configs can change this behavior
+
+**Bug Fixes**
+* Fixed sandwich meats not showing correct cooked icon and shading
+* Fixed oven breaking if made on any other block than igneous intrusive or extrusive stone
+* Fixed sandwich food ticking to drop items if nothing is beneath it
+* Fixed TFC powders turning into flux on pickup
 
 ## Cooking with TFC v0.0.5.0
 **New Features**
