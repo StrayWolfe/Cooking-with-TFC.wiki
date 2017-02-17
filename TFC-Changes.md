@@ -1,8 +1,9 @@
-* [[TFC Foods| TFC-Changes#tfc-foods]]
-* [[Meats| TFC-Changes#meats]]
-* [[Salts| TFC-Changes#salts]]
-* [[Grains| TFC-Changes#grains]]
-* [[Food Prep Surface| TFC-Changes#food-prep-surface]]
+* [[TFC Foods | TFC-Changes#tfc-foods]]
+* [[Meats | TFC-Changes#meats]]
+* [[Salts | TFC-Changes#salts]]
+* [[Grains | TFC-Changes#grains]]
+* [[Pumpkins | TFC-Changes#pumpkins]]
+* [[Food Prep Surface | TFC-Changes#food-prep-surface]]
 
 **TFC Foods**
 
@@ -24,6 +25,11 @@ Rock salt now produces 8 oz. of rock salt from being crushed in a quern. A bucke
 Grains are now refined by right-clicking the whole grain on a hard surface to place it. Next, repeatedly left-click the grain to separate it into refined grain and straw. The refined grain is then processed in the quern to flour. The flour is made into dough in a [Mixing Bowl](https://github.com/StrayWolfe/Cooking-with-TFC/wiki/Mixing-Bowl) with water. The following image shows the various levels of grain processing.
 
 ![Grain Refining](http://i.imgur.com/5Dp3a2L.png)
+***
+
+**Pumpkins**
+
+Pumpkins no longer drop pumpkin blocks but instead drop pumpkin seeds that can be grown on farmland and used to make Jack O' Lanterns.
 ***
 
 **Food Prep Surface**
