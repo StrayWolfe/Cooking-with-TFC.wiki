@@ -12,7 +12,7 @@ The crafting recipe is shown below. The table produced is based on the type of w
 ![Table Recipes](http://i.imgur.com/o4b2SAh.jpg)
 
 ##Use
-The Food Prep Table is used to make items like salads, sandwiches and salt meats. The placement of items on the table is dependent on where the top of the table is clicked. Only one item can be made at a time on a side of the table.
+The Food Prep Table is used to make items like salads, sandwiches and salt meats. The placement of items on the table is dependent on where the top of the table is clicked. Only one item can be made at a time on a side of the table. In addition, items can be placed on the table by right-clicking the top of the table with the item in hand. Each side can hold up to four unique items. Items can be removed from the table by right-clicking the item with an empty hand.
 
 ##Sandwiches
 ![Sandwich](http://i.imgur.com/buwTUJP.png)
