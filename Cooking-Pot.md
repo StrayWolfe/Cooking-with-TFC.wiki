@@ -7,7 +7,7 @@
 
 ![Cooking Pot](http://i.imgur.com/JWA6660.png)
 
-##Usage
+## Usage
 The cooking pot is used to cook soups and stews, boil meats or evaporate salt water into sea salt. The cooking pot is placed on the fire pit by shift + right clicking a fire pit with a cooking pot. The cooking pot can be removed from the fire pit by shift + right clicking the side of an empty pot that is covered with its lid with an empty hand. 
 
 Firewood can be added to the cooking pot by either tossing a log onto the pot or right clicking the side of the pot with a log. The log will appear as one of four logs under the pot and up to 4 logs can be added to the pot. The cooking pot can be lit with either a firestarter or flint & steel by right clicking the side of a pot containing at least one log.
@@ -16,12 +16,12 @@ Before anything can be added to the inside of the cooking pot, the lid must firs
 
 The cooking pot must reach the appropriate temperature before the recipe will begin to cook. Once the appropriate temperature has been reached, the pot will begin to emit steam particles and continue to emit steam until it is done cooking. Once the pot is done cooking, the lid on the pot will be moved to the side revealing the contents of the pot. To retrieve the contents, first remove the lid by shift + right clicking the top of the pot. Most recipes produce a fluid that requires a bowl, simply right click the top of the pot with a bowl to fill it with the fluid. Broth requires a jug and can be retrieved by right clicking the top of the pot with the jug. Cooked items can be retrieved by right clicking the top of the pot with an empty hand. Recipes are listed in the NEI and indicate the required fluid and ingredients with their respective quantities. 
 
-##Crafting Recipe
+## Crafting Recipe
 The Cooking Pot is crafted from 5 clay with the following recipe and fired in a kiln.
 
 ![Cooking Pot Recipe](http://i.imgur.com/f0ZHM6a.png)
 
-##Soups
+## Soups
 All soups make 4 bowls of soup, simply right-click the top of a pot with a ceramic bowl to retrieve the soup. The following lists the required ingredients and fluid for each recipe.
 
 **Vegetable Soup**:
@@ -36,7 +36,7 @@ All soups make 4 bowls of soup, simply right-click the top of a pot with a ceram
 
 12 oz. of boiled chicken, 4 oz. of carrot, 2 oz. of onion and 2 oz. of salt in 1000 milliBuckets of Broth yielding 4 bowls of 10 oz. Chicken soup
 
-##Stews
+## Stews
 All stews make 4 bowls of stew, simply right-click the top of a pot with a ceramic bowl to retrieve the stew. The following lists the required ingredients and fluid for each recipe.
 
 **Beef Stew**: 
@@ -51,8 +51,8 @@ All stews make 4 bowls of stew, simply right-click the top of a pot with a ceram
 
 12 oz. of boiled fish, 4 oz. of potato, 2 oz. of onion, 2 oz. of flour in 1000 milliBuckets of Broth yielding 4 bowls of 10 oz. Fish chowder
 
-##Broth & Boiled Meats
+## Broth & Boiled Meats
 Broth is made by boiling 20 oz. of either raw chicken, beef, fish, pork or venison for 1 hour in 1000 milliBuckets of fresh water. The meats will turn into 20 oz. of a boiled meat and in the process produce 1000 milliBuckets of broth. Broth is removed from the cooking pot with a jug. Broth can also be made with 4 oz. of onion, 4 oz. of carrot, 4 oz. of cabbage and 4 oz. of garlic in a 1000 milliBuckets of fresh water for 1 hour in a cooking pot consuming 2 oz. of each ingredient and returning the remaining 2 oz. of each ingredient and a jug of broth.
 
-##Sea Salt
+## Sea Salt
 A bucket of salt water can be boiled off for 2 hours in a cooking pot giving 2 oz. of sea salt.
